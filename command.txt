@@ -1,0 +1,2 @@
+git config --global user.name "yujin"
+git config --global user.email "o6112736o@gmail.com"
